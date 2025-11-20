@@ -1,0 +1,69 @@
+Q: What does DBMS stand for?
+A) Database Management System
+B) Data Base Managing Service
+C) Data Management Server
+D) Database Manipulation Software
+ANS:A
+
+Q: Which of the following is not a type of database?
+A) Hierarchical
+B) Network
+C) Relational
+D) Linear
+ANS:D
+
+Q: What is a table in a database?
+A) Collection of files
+B) Collection of related data entries
+C) Collection of queries
+D) Collection of keys
+ANS:B
+
+Q: Which key uniquely identifies each record in a table?
+A) Foreign key
+B) Candidate key
+C) Primary key
+D) Alternate key
+ANS:C
+
+Q: What is a foreign key?
+A) Key from another database
+B) Key that links two tables
+C) Key that identifies duplicate rows
+D) Key that defines table structure
+ANS:B
+
+Q: Which language is used to query databases?
+A) HTML
+B) SQL
+C) XML
+D) PHP
+ANS:B
+
+Q: Which command is used to remove all records from a table?
+A) DELETE
+B) DROP
+C) REMOVE
+D) CLEAR
+ANS:A
+
+Q: What does the SQL command SELECT do?
+A) Inserts data
+B) Deletes data
+C) Retrieves data
+D) Updates data
+ANS:C
+
+Q: Which of the following is not a SQL constraint?
+A) UNIQUE
+B) CHECK
+C) ORDER
+D) DEFAULT
+ANS:C
+
+Q: What is normalization in DBMS?
+A) Reducing redundancy in data
+B) Increasing redundancy in data
+C) Backing up data
+D) Deleting unnecessary data
+ANS:A

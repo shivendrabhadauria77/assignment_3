@@ -1,0 +1,69 @@
+Q: What is the correct file extension for Python files?
+A) .pyth
+B) .pt
+C) .py
+D) .p
+ANS:C
+
+Q: Which keyword is used to define a function in Python?
+A) func
+B) define
+C) def
+D) function
+ANS:C
+
+Q: What is the output of print(2**3)?
+A) 6
+B) 8
+C) 9
+D) 5
+ANS:B
+
+Q: Which of the following is a mutable data type in Python?
+A) Tuple
+B) List
+C) String
+D) Frozen Set
+ANS:B
+
+Q: What is the correct way to create a dictionary in Python?
+A) dict = {1,2,3}
+B) dict = (1: 'a', 2: 'b')
+C) dict = {1: 'a', 2: 'b'}
+D) dict = [1: 'a', 2: 'b']
+ANS:C
+
+Q: Which of the following functions can be used to get the length of a list?
+A) count()
+B) size()
+C) length()
+D) len()
+ANS:D
+
+Q: What is the output of print(type([]))?
+A) <class 'list'>
+B) <class 'tuple'>
+C) <class 'set'>
+D) <class 'dict'>
+ANS:A
+
+Q: Which keyword is used for exception handling in Python?
+A) error
+B) catch
+C) except
+D) throw
+ANS:C
+
+Q: What is the output of print(bool(0))?
+A) True
+B) False
+C) 0
+D) None
+ANS:B
+
+Q: Which of these is used to take user input in Python?
+A) get()
+B) input()
+C) scanf()
+D) readline()
+ANS:B
